@@ -111,7 +111,7 @@ Les 13 questions métier complètes se trouvent dans [`05_analyses.sql`](05_anal
 **Prérequis** : Python 3 installé.
 
 ```bash
-git clone https://github.com/afrotechconstant-rgb/credit-core-microfinance.git
+git clone https://github.com/djambaconstant/credit-core-microfinance.git
 cd credit-core-microfinance
 python 02_generer_donnees.py
 ```
