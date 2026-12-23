@@ -63,10 +63,10 @@ Dashboard Power BI
 | Échéances générées | 50 100 |
 | Remboursements enregistrés | 44 167 |
 | Encours de crédit | environ 146 M FCFA |
-| PAR 30 | environ 11,9 % |
-| Taux de remboursement | environ 98,4 % |
+| PAR 30 | environ 12,1 % |
+| Taux de remboursement | environ 98,2 % |
 
-*Valeurs obtenues sur la simulation fournie. Elles peuvent varier si la date d'exécution change.*
+*Valeurs obtenues sur la simulation fournie, au 21 novembre 2026. Elles peuvent varier si la date d'exécution change.*
 
 ## 8. Exemples de requêtes
 
